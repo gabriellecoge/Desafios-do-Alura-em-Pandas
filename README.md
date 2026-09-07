@@ -1,2 +1,4 @@
-# Desafios-do-Alura-em-Pandas
-Copilado de sasafios desenvolvido durante as aulas do Alura, sobre Pandas
+Compilado de desafios desenvolvidos durante as aulas de Pandas da Alura
+
+
+Durante as aulas realizei algumas atividade do curso em Pandas.
